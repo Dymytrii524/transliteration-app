@@ -1,0 +1,53 @@
+body {
+  margin: 0;
+  font-family: system-ui, Arial, sans-serif;
+  background: #ffffff;
+}
+
+.wrap {
+  width: min(760px, calc(100% - 32px));
+  margin: 60px auto;
+  padding: 28px;
+  background: #b9dcff;
+  border: 3px solid #7c3aed;
+  border-radius: 10px;
+  box-shadow: 0 10px 28px rgba(0,0,0,0.12);
+}
+
+.title {
+  margin: 0 0 18px;
+  text-align: center;
+  font-size: 34px;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.pair {
+  background: rgba(255,255,255,0.35);
+  border: 2px solid rgba(124,58,237,0.35);
+  border-radius: 10px;
+  padding: 14px;
+}
+
+.label {
+  display: block;
+  margin: 10px 0 6px;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border-radius: 8px;
+  border: 1px solid rgba(15, 23, 42, 0.25);
+  padding: 10px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+  font-size: 14px;
+  resize: vertical;
+  background: #ffffff;
+}
+
+.output {
+  background: #f1f5f9;
+}
